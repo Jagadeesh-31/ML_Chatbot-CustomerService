@@ -1,0 +1,79 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "Is anyone there", "Can you help me", "What's up"],
+      "responses": ["Hello! How can I help you today?", "Hi there. What can I do for you?", "Welcome! Tell me what you need help with."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Take care", "I am done", "Thanks bye", "End chat", "Talk later"],
+      "responses": ["Goodbye! Have a great day.", "See you later.", "Thanks for chatting with us."]
+    },
+    {
+      "tag": "product_inquiry",
+      "patterns": ["What products do you have", "Show me your catalog", "Tell me about products", "What do you sell", "Product list", "Available categories", "Show electronics", "Do you sell clothing"],
+      "responses": ["We offer electronics, clothing, home goods, and office supplies. Which category interests you?", "I can help with product details. Please tell me the item or category.", "Our main categories are electronics, fashion, home, and office essentials."]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["Where is my order", "Track my order", "Order status", "When will my order arrive", "Find order 123456", "Check order #789012", "My package is late", "Delivery tracking"],
+      "responses": ["I can help track it. Please share your order ID.", "Please send the order number so I can check the status.", "Share your order ID and I will look up the latest update."]
+    },
+    {
+      "tag": "return_refund",
+      "patterns": ["How do I return", "Can I get a refund", "Return policy", "Money back", "I want to return my item", "Refund request", "Exchange product", "Cancel and refund"],
+      "responses": ["We support 30-day returns for eligible items. Please share your order ID.", "I can guide you through a return. What is your order number?", "Refunds are usually processed after inspection. Please provide your order ID."]
+    },
+    {
+      "tag": "payment_issue",
+      "patterns": ["Payment declined", "Card not working", "Payment error", "I cannot pay", "UPI failed", "Transaction failed", "Money deducted but no order", "Payment stuck"],
+      "responses": ["Please check the payment details or try another method. If money was deducted, share the transaction ID.", "I am sorry about the payment issue. Please send the payment reference or order ID.", "Try again after a moment, or use a different payment method. I can also help escalate this."]
+    },
+    {
+      "tag": "delivery_time",
+      "patterns": ["How long is delivery", "Shipping time", "When will I get my order", "Delivery days", "Express delivery", "Same day delivery", "How fast can you ship", "Standard shipping"],
+      "responses": ["Standard delivery usually takes 5 to 7 business days. Express delivery takes 2 to 3 days.", "Delivery time depends on location, but standard shipping is normally 5 to 7 business days.", "Express delivery is available for many items and usually arrives in 2 to 3 business days."]
+    },
+    {
+      "tag": "product_availability",
+      "patterns": ["Is this in stock", "Is it available", "When back in stock", "Do you have this product", "Stock check", "Available now", "Out of stock", "Can I buy this today"],
+      "responses": ["Please tell me the product name so I can check availability.", "Which item would you like to check?", "Share the product name or SKU and I will help with stock information."]
+    },
+    {
+      "tag": "pricing_query",
+      "patterns": ["How much does this cost", "What is the price", "Price information", "Any discount", "How much for laptop", "Cost of this item", "Show price", "Is there an offer"],
+      "responses": ["Please share the product name so I can give the exact price.", "Which item do you want pricing for?", "I can help with price and discount details. Tell me the product name."]
+    },
+    {
+      "tag": "account_creation",
+      "patterns": ["How to create account", "Sign up process", "Register", "New account", "Create login", "Open account", "Make profile", "How do I join"],
+      "responses": ["Click Sign Up on the website and fill in your name, email, and password.", "You can register with your email or phone number from the Sign Up page.", "Account creation takes a minute. Use the Sign Up option and verify your contact details."]
+    },
+    {
+      "tag": "contact_support",
+      "patterns": ["How to contact support", "Support number", "Support email", "Talk to agent", "Customer care", "Need human help", "Call support", "Escalate to support"],
+      "responses": ["You can email support@example.com or call 1-800-SUPPORT.", "I can help here, or you can contact support@example.com for a human agent.", "For urgent help, call 1-800-SUPPORT."]
+    },
+    {
+      "tag": "complaint",
+      "patterns": ["I have a complaint", "Bad experience", "Poor service", "Not satisfied", "This is terrible", "I am angry", "Very disappointed", "Service is bad"],
+      "responses": ["I am sorry this happened. Please tell me what went wrong so I can help.", "That is not the experience we want for you. Share the details and I will assist.", "I understand your concern. Please send the order ID or issue details."]
+    },
+    {
+      "tag": "compliment",
+      "patterns": ["Great service", "Excellent", "Love your products", "Amazing experience", "Thank you", "Very helpful", "Good support", "Nice work"],
+      "responses": ["Thank you! We appreciate your feedback.", "Glad to hear that. I am happy to help.", "Thanks for the kind words."]
+    },
+    {
+      "tag": "faq",
+      "patterns": ["FAQ", "Help", "Common questions", "How do I", "I need help", "Can you answer a question", "What can you do", "Guide me"],
+      "responses": ["I can help with orders, returns, payment issues, delivery, product availability, pricing, and support.", "Ask me about tracking, refunds, payments, shipping, or product information.", "I am here for customer-service questions. What would you like to know?"]
+    },
+    {
+      "tag": "out_of_scope",
+      "patterns": ["Tell me a joke", "What is the weather", "Political opinion", "Random talk", "Play music", "Book movie ticket", "Write my homework", "Who will win the election"],
+      "responses": ["I specialize in customer-service questions. How can I help with shopping or orders?", "I can best help with products, orders, delivery, returns, and support.", "That is outside my support area, but I can help with your shopping questions."]
+    }
+  ]
+}

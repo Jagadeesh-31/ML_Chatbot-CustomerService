@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Customer Service Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="chat-header">
+      <div>
+        <h1>Smart Customer Service Chatbot</h1>
+        <p>Realtime office support demo</p>
+      </div>
+      <button class="utility-button" id="debugToggle" type="button" aria-pressed="false">Debug</button>
+    </header>
+
+    <section class="session-strip" aria-live="polite">
+      <span>Session</span>
+      <strong id="sessionId">Starting...</strong>
+    </section>
+
+    <section class="messages" id="messages" aria-live="polite"></section>
+
+    <div class="typing-indicator hidden" id="typingIndicator" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+
+    <aside class="debug-panel hidden" id="debugPanel">
+      <dl>
+        <div><dt>Intent</dt><dd id="debugIntent">-</dd></div>
+        <div><dt>Confidence</dt><dd id="debugConfidence">-</dd></div>
+        <div><dt>Sentiment</dt><dd id="debugSentiment">-</dd></div>
+        <div><dt>Entities</dt><dd id="debugEntities">-</dd></div>
+      </dl>
+    </aside>
+
+    <form class="composer" id="chatForm">
+      <input id="messageInput" name="message" type="text" autocomplete="off" placeholder="Ask about orders, returns, payments, or products">
+      <button id="sendButton" type="submit">Send</button>
+    </form>
+  </main>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

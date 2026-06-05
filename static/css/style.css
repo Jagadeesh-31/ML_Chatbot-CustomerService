@@ -1,0 +1,268 @@
+:root {
+  --ink: #1f2933;
+  --muted: #627282;
+  --line: #d9e2ec;
+  --panel: #ffffff;
+  --surface: #f4f7fb;
+  --primary: #1167b1;
+  --primary-dark: #0b4f86;
+  --accent: #16845b;
+  --warning: #b54708;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  background: #eef3f8;
+}
+
+.app-shell {
+  width: min(760px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  padding: 20px;
+  color: #ffffff;
+  background: #143d59;
+}
+
+.chat-header h1 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.chat-header p {
+  margin: 6px 0 0;
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+.utility-button,
+.composer button {
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.utility-button {
+  min-width: 76px;
+  height: 38px;
+  color: #143d59;
+  background: #ffffff;
+}
+
+.session-strip {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  background: #fbfdff;
+}
+
+.session-strip strong {
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px 20px;
+  background: var(--surface);
+}
+
+.message-row {
+  display: flex;
+  margin-bottom: 12px;
+}
+
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.message-bubble {
+  max-width: min(82%, 520px);
+  padding: 11px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  line-height: 1.45;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.message-row.user .message-bubble {
+  color: #ffffff;
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.message-meta {
+  display: block;
+  margin-top: 6px;
+  color: #7b8794;
+  font-size: 11px;
+}
+
+.message-row.user .message-meta {
+  color: #dbeafe;
+}
+
+.typing-indicator {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  height: 34px;
+  padding: 0 20px;
+  background: var(--surface);
+}
+
+.typing-indicator span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--muted);
+  animation: bounce 1.2s infinite ease-in-out;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.debug-panel {
+  padding: 12px 20px;
+  border-top: 1px solid var(--line);
+  background: #fffaf0;
+}
+
+.debug-panel dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.debug-panel dt {
+  color: var(--warning);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.debug-panel dd {
+  margin: 3px 0 0;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.composer {
+  display: flex;
+  gap: 10px;
+  padding: 14px;
+  border-top: 1px solid var(--line);
+  background: #ffffff;
+}
+
+.composer input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0 13px;
+  font-size: 15px;
+}
+
+.composer input:focus {
+  outline: 3px solid #cde8ff;
+  border-color: var(--primary);
+}
+
+.composer button {
+  min-width: 86px;
+  height: 44px;
+  color: #ffffff;
+  background: var(--primary);
+}
+
+.composer button:hover {
+  background: var(--primary-dark);
+}
+
+.composer button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-5px);
+  }
+}
+
+@media (max-width: 560px) {
+  .chat-header {
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .chat-header h1 {
+    font-size: 20px;
+  }
+
+  .messages {
+    padding: 14px;
+  }
+
+  .message-bubble {
+    max-width: 90%;
+  }
+
+  .debug-panel dl {
+    grid-template-columns: 1fr;
+  }
+
+  .composer {
+    padding: 10px;
+  }
+
+  .composer button {
+    min-width: 70px;
+  }
+}
