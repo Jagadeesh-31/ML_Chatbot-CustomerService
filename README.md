@@ -37,6 +37,12 @@ pip install -r requirements.txt
 copy .env.example .env
 ```
 
+For the optional local ML experiments, install the larger dependency set:
+
+```bash
+pip install -r requirements-full.txt
+```
+
 ## Run
 
 ```bash
@@ -44,6 +50,19 @@ python app.py
 ```
 
 Open `http://localhost:5000`.
+
+## Deploy to Vercel
+
+This project includes `api/index.py` and `vercel.json` so Vercel can run the Flask app as a Python serverless function.
+
+Use these settings on Vercel:
+
+- Framework Preset: `Other`
+- Build Command: leave empty
+- Output Directory: leave empty
+- Install Command: `pip install -r requirements.txt`
+
+After pushing to GitHub, import the repository in Vercel and deploy. The root URL should open the chatbot UI.
 
 ## API Endpoints
 
